@@ -1,0 +1,49 @@
+{
+  "version": "5.4.1",
+  "model": "logistic_regression_light",
+  "chapter": "5",
+  "lesson": "5.4",
+  "features": [
+    "difficulty",
+    "attempts_count",
+    "used_help",
+    "time_spent_sec",
+    "showed_solution",
+    "bkt_mastery"
+  ],
+  "feature_scaling": {
+    "difficulty": "easy=0, medium=0.5, hard=1",
+    "attempts_count": "attempts minus one",
+    "time_spent_sec": "clipped to 300 and divided by 300"
+  },
+  "weights": {
+    "bias": -0.25,
+    "difficulty": -0.35,
+    "attempts_count": -0.2,
+    "used_help": -0.3,
+    "time_spent_sec": 0.12,
+    "showed_solution": -0.4,
+    "bkt_mastery": 1.8
+  },
+  "supported_skills": [
+    "stat102_5_4_conditional_space",
+    "stat102_5_4_intersection",
+    "stat102_5_4_formula",
+    "stat102_5_4_denominator",
+    "stat102_5_4_replacement_state",
+    "stat102_5_4_no_replacement_state",
+    "stat102_5_4_conditional_second_draw",
+    "stat102_5_4_multiplication_rule",
+    "stat102_5_4_ordered_events",
+    "stat102_5_4_compound_space",
+    "stat102_5_4_event_probability",
+    "stat102_5_4_intersection_probability",
+    "stat102_5_4_independence_product",
+    "stat102_5_4_independence_decision",
+    "stat102_5_4_independent_intersection",
+    "stat102_5_4_complement",
+    "stat102_5_4_independent_complement",
+    "stat102_5_4_symbol_direction",
+    "stat102_5_4_probability_input"
+  ]
+}
